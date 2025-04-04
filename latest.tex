@@ -1,0 +1,265 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{tikz}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+\usepackage{lmodern}  % Latin Modern, an enhanced version of Computer Modern
+\usepackage[T1]{fontenc}  % Better font encoding for Computer Modern
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+\usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\color[RGB]{0,0,128}
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+% ----------HEADING----------
+% \begin{tikzpicture}[overlay, remember picture]
+%   \node[xshift=-10mm,yshift=-10mm] at (current page.north east) {\href{https://qrplanet.com/0ykpsr}{\includegraphics[height=30px]{qr-code.png}}};
+% \end{tikzpicture}
+
+\vspace{-15pt}
+\begin{center}
+  \textbf{\Huge \scshape \color[HTML]{000080}{Harsh Dadhich}} \\ \vspace{1pt}
+  \small Tracy, CA $|$
+  \href{mailto:me@harshdadhich.com}{\color[HTML]{000080}{\faEnvelope}~\color[HTML]{000000}\underline{me@harshdadhich.com}} $|$
+  \href{tel:+12090000000}{\color[HTML]{000080}{\faPhone}~\color[HTML]{000000}\underline{(209) XXX-XXXX}} $|$
+  \href{https://www.linkedin.com/in/hdadhich01/}{\color[HTML]{000080}{\faLinkedin}~\color[HTML]{000000}\underline{hdadhich01}} $|$
+  \href{https://github.com/hdadhich01}{\color[HTML]{000080}{\faGithub}~\color[HTML]{000000}\underline{hdadhich01}}
+  \vspace{-15pt}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Graduate School}{Incoming Fall 2025}
+{Master's of Science / Master's of Engineering}{City, CA}
+% \begin{itemize}[itemsep=-1pt, parsep=1pt]
+%   \item\small \textbf{Coursework}{: Computer Systems, Data Structures \& Algorithms, Computer Architecture, Applied Discrete, Calculus, Machine Learning, Linear Algebra, Algorithm Analysis, Prog Lang Foundations, Artificial Intelligence}
+% \end{itemize}
+
+\vspace{5pt}
+
+\resumeSubheading
+{University of California, Santa Cruz}{Sep 2022 -- Jun 2025}
+{Bachelor's of Science: Computer Science}{Santa Cruz, CA}
+\begin{itemize}[itemsep=-1pt, parsep=1pt]
+  \item\small \textbf{GPA}{: 3.75} | \textbf{Awards}{: Dean's Honors List, Chancellor's Undergraduate Internship Program}
+  \item\small \textbf{Coursework}{: Computer Systems \& Architecture, Data Structures \& Algorithms, Machine Learning, Functional Prog}
+\end{itemize}
+
+\resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%-----------EXPERIENCE-----------
+\section{Professional Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Dento AI}{Oct 2024 -- Current}
+{Software Engineer Intern}{San Francisco, CA}
+\resumeItemListStart
+\resumeItem{Conducted research to optimize a clinical consultation AI by reducing latency through client-side audio streaming}
+\resumeItem{Achieved a \textbf{22x} server-side speedup with bulk transcription processing through Deepgram and multi-threading}
+\resumeItem{Engineered a Django ORM script and pitched to lead engineers to address data retention policies with PostgreSQL}
+\resumeItemListEnd
+
+\resumeSubheading
+{Intuitive Surgical}{Jun 2024 -- Sep 2024}
+{DevOps Engineer Intern}{Sunnyvale, CA}
+\resumeItemListStart
+\resumeItem{Produced Terraform pipelines for AWS infrastructure deployment (ALB, NLB, VPC, etc.) in multi-region setups}
+\resumeItem{Migrated CI/CD pipelines for an internal QA project streamlining security for an SDLC efficiency increase of \textbf{60\%}}
+\resumeItem{Automated infrastructure deployment and scaling with Terraform, and created AMIs using HashiCorp Packer}
+\resumeItemListEnd
+
+\resumeSubheading
+{CITRIS and the Banatao Institute}{May 2024 -- Jul 2024}
+{Data Scientist Intern}{Berkeley, CA}
+\resumeItemListStart
+\resumeItem{Benchmarking and developing LLM tests on a nuclear energy project for an AI/ML Analytics B2B (\href{https://beyondthearc.com}{\underline{Beyond the Arc}})}
+\resumeItem{Tailored web application to produce a \textbf{45\%} increase in efficiency for analyzing regulatory guideline documents}
+\resumeItem{Conducting text mining and chunking for RAG in a Generative AI project along with NLP on technical documents}
+\resumeItemListEnd
+
+% \resumeSubheading
+% {UCSC Genomics Institute}{Apr 2024 -- Current}
+% {Undergraduate Research Assistant}{Santa Cruz, CA}
+% \resumeItemListStart
+% \resumeItem{Curated functional code developing artificial/observed datasets through simulating extracellular recordings}
+% \resumeItem{Mentored by Dr. Mircea Teodorescu and compared datasets for a {\textbf{25\%}} increase in neural spike-sorting accuracy}
+% \resumeItem{Leveraged lab AWS S3 buckets and Nautilus clusters with Python for data storage, processing, and analysis}
+% \resumeItem{Formulated schemas for an autonomous agent framework to execute IoT-based wet lab experiments with LLMs}
+% \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-10pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\textbf{\color[HTML]{000000}\href{https://pypi.org/project/round-nutrition/}{\textcolor{black}{\faGithub}~\underline{round-nutrition -- FDA Compliant Nutritional Rounding Package}}} $|$ \emph{PyPI, Docker, GitHub Actions}}{July 2022}
+\vspace{2pt}
+\resumeItemListStart
+\resumeItem{Shipped a package to round nutritional value data to meet federal standards and regulations (FDA, USDA, NDC)}
+\resumeItem{Received \textbf{18k+ downloads} from popular projects for use in nutritional interfaces and calculators}
+\resumeItemListEnd
+
+\vspace{-2pt}
+\resumeProjectHeading
+{\textbf{\color[HTML]{000000}\href{https://api.slug.tools}{\textcolor{black}{\faGithub}~\underline{SlugTools -- REST API for Aggregated University Data}}} $|$ \emph{Flask + Quart, BeautifulSoup, Gunicorn}}{May 2022}
+\vspace{2pt}
+\resumeItemListStart
+\resumeItem{Deployed a RESTful API on parsed/scraped university data for course catalog, dining, and facility services}
+\resumeItem{Streamlined deployment and improved server resource usage by \textbf{20\%} with CI/CD and periodic scraping}
+\resumeItemListEnd
+
+\vspace{-2pt}
+\resumeProjectHeading
+{\textbf{\color[HTML]{000000}\href{https://github.com/hdadhich01/Albert}{\textcolor{black}{\faGithub}~\underline{Albert -- Social Media Bot for Academic Community}}} $|$ \emph{discord.py, PIL, NumPy, Pandas}}{October 2020}
+\vspace{2pt}
+\resumeItemListStart
+\resumeItem{Tailored a social media app to my local academic community with music display, trivia, weather querying, etc}
+\resumeItem{Increased peer community productivity by \textbf{35\%} with features such as media processing, reminders, and alerts}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-10pt}
+
+%-----------OTHER---------------
+\section{Other}
+\resumeSubHeadingListStart
+\resumeSubheading{NASA Lucy Pipeline Program}{January 2024}{Mission Concept Academy}{Remote}
+\resumeItemListStart
+\resumeItem{Collaborated with industry experts to develop mission-relevant engineering and project management skills}
+\resumeItem{Directed a mission concept proposal as a team project manager and utilized Siemens NX CAD for rover modeling}
+\resumeItemListEnd
+
+\resumeSubheading{GitHub Campus Expert}{May 2023}{Leadership Program}{Santa Cruz, CA}
+\resumeItemListStart
+\resumeItem{Selected as \textbf{1 of 90} undergraduate students in a competitive pool of over \textbf{6,000} applicants worldwide}
+\resumeItem{Chosen to represent my university through the platform and introduce students to open-source development}
+\resumeItem{Led workshops on version control and industry practices at Northeastern University -- Silicon Valley Campus}
+% \resumeItem{Uplifted my local community with technical and professional training, mentorship, and support from GitHub}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-10pt}
+
+%-----------SKILLS-----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+        \textbf{Languages}{: Python, Shell, C, C\texttt{++}, Java, TypeScript, HTML/CSS, \LaTeX} \\
+        \textbf{Tools}{: Terraform, Packer, Docker, Git, Jira, Figma, Canva, Adobe Suite} \\
+        \textbf{Libraries}{: AngularJS, ReactJS, Node.js, BeautifulSoup, Pandas, Tensorflow, Flask} \\
+        \textbf{Platforms}{: AWS, Digital Ocean, Firebase, Cloudflare, Linux (Ubuntu)} \\
+        }}
+\end{itemize}
+% \vspace{-15pt}
+
+\end{document}

@@ -1,4 +1,6 @@
-curr.tex
+# Private contact details and local build output
+private.tex
+build/
 
 ## Core latex/pdflatex auxiliary files:
 *.aux

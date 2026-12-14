@@ -13,9 +13,9 @@ jobs:
           fetch-depth: 0 # Fetch all branches, including `archive`
 
       - name: Build with latex-action
-        uses: dante-ev/latex-action@latest
+        uses: dante-ev/latex-action@2026-D
         with:
-          root_file: ${{ env.FILE }}
+          root_file: ${{ env.FILE }}.tex
           working_directory: ${{ env.DIR }}
 
       - name: Move document

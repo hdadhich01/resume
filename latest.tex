@@ -85,6 +85,13 @@
 % Icon + its text equivalent for parsers (like alt text): \iconalt{\faLinkedin}{LinkedIn: }
 \newcommand{\iconalt}[2]{\BeginAccSupp{method=plain,ActualText={#2}}#1\EndAccSupp{}}
 
+% Contact details. The public values are set here. `make private` also reads the
+% gitignored private.tex, which overrides them and adds a phone number.
+\newcommand{\contactemail}{me@harshdadhich.com}
+\newcommand{\contactphone}{} % shown form, e.g. (555) 010-0199
+\newcommand{\contacttel}{}   % dialable form, e.g. +15550100199
+\ifdefined\private\InputIfFileExists{private.tex}{}{\errmessage{private.tex not found}}\fi
+
 % Link underline at one fixed depth, whatever the letters
 \newcommand{\lnk}[1]{\underline{\smash{#1}\vphantom{,}}}
 
@@ -154,7 +161,8 @@
 \begin{center}
 	\textbf{\Huge \scshape \color[HTML]{000080}{Harsh Dadhich}} \\ \vspace{1pt}
 	\footnotesize Washington, DC (open to SF/NYC) $|$
-	\href{mailto:me@harshdadhich.com}{\color[HTML]{000000}\lnk{me@harshdadhich.com}} $|$
+	\href{mailto:\contactemail}{\color[HTML]{000000}\lnk{\contactemail}} $|$
+	\if\relax\detokenize\expandafter{\contactphone}\relax\else\href{tel:\contacttel}{\color[HTML]{000000}\lnk{\contactphone}} $|$ \fi
 	\href{https://harshdadhich.com}{\color[HTML]{000000}\lnk{harshdadhich.com}} $|$
 	\href{https://www.linkedin.com/in/hdadhich01/}{\color[HTML]{000080}{\iconalt{\faLinkedin}{LinkedIn: }}~\color[HTML]{000000}\lnk{hdadhich01}} $|$
 	\href{https://github.com/hdadhich01}{\color[HTML]{000080}{\iconalt{\faGithub}{GitHub: }}~\color[HTML]{000000}\lnk{hdadhich01}}
